@@ -1,0 +1,2 @@
+<!ENTITY % probe SYSTEM "file:///NONEXIST-PCMARKER-ALPHA">
+%probe;
