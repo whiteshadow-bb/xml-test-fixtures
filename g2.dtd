@@ -1,0 +1,5 @@
+<!ELEMENT cXML (Request)>
+<!ATTLIST cXML payloadID CDATA #IMPLIED timestamp CDATA #IMPLIED xml:lang CDATA #IMPLIED>
+<!ATTLIST Request deploymentMode CDATA #IMPLIED>
+<!ELEMENT Request (#PCDATA)>
+<!ENTITY ge "ZZGEOK">

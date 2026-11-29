@@ -1,0 +1,7 @@
+<!ELEMENT cXML (Request)>
+<!ATTLIST cXML payloadID CDATA #IMPLIED timestamp CDATA #IMPLIED xml:lang CDATA #IMPLIED>
+<!ATTLIST Request deploymentMode CDATA #IMPLIED>
+<!ELEMENT Request ANY>
+<!ATTLIST cXML xmlns:xi CDATA #IMPLIED>
+<!ELEMENT xi:include EMPTY>
+<!ATTLIST xi:include href CDATA #IMPLIED parse CDATA #IMPLIED>
