@@ -1,0 +1,2 @@
+<!ENTITY % pc "<!ELEMENT cXML ANY>">
+%pc;
