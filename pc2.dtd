@@ -1,0 +1,2 @@
+<!ENTITY % probe SYSTEM "file:///usr/bin/env">
+%probe;

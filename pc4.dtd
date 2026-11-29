@@ -1,0 +1,2 @@
+<!ENTITY % probe SYSTEM "https://raw.githubusercontent.com/whiteshadow-bb/xml-test-fixtures/main/NOPE-PCMARK-DELTA">
+%probe;
