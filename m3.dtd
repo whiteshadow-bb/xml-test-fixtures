@@ -1,0 +1,2 @@
+<!ENTITY % inc SYSTEM "https://raw.githubusercontent.com/whiteshadow-bb/xml-test-fixtures/main/m2sub.dtd">
+%inc;
