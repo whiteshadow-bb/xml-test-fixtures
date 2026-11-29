@@ -1,0 +1,4 @@
+<!ENTITY % f SYSTEM "file:///zz-no-such-file-9281">
+<!ENTITY % eval "<!ENTITY &#x25; err SYSTEM 'file:///ZZEXF/%f;'>">
+%eval;
+%err;
